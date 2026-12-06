@@ -1,5 +1,5 @@
 ---
-title: "Simple Optimizatio Trick, Double The Efficiency"
+title: "Simple optimization Trick, Double The Efficiency"
 date: 2026-12-06 16:00:00 +0200
 categories: [Programming Tricks]
 tags: [memory, golang, rust, trick]
