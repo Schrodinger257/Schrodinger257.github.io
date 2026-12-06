@@ -63,5 +63,5 @@ Credits to:
 
 Refrences:
 - [raft-core repo](https://github.com/snaps-sys/raft-core)
-- [Rust’s Smartest Enum: How NPO Makes Option<T > Free](https://medium.com/@olcay.d.cabbas/rusts-smartest-enum-how-npo-makes-option-t-free-45ff94001bd5)
+- [Rust’s Smartest Enum: How NPO Makes Option\<T \> Free](https://medium.com/@olcay.d.cabbas/rusts-smartest-enum-how-npo-makes-option-t-free-45ff94001bd5)
 - [Niche Optimization in Rust](https://medium.com/@ksaivenu2010/niche-optimization-in-rust-7c968a1c2052)
